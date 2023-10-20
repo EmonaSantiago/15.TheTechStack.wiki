@@ -29,3 +29,5 @@ https://docs.netlify.com/integrations/frameworks/eleventy/
 https://www.mikestreety.co.uk/blog/add-netlify-cms-to-an-existing-11ty-site/
 
 https://11ty.rocks/
+
+https://github.com/karateschooljohnsmit/karateschooljohnsmit.nl
