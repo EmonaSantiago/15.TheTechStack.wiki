@@ -1,9 +1,11 @@
-### Navigeer door het analyseer fase
-- [Wat is 11ty?]()
-- [Sprint planning]()
 # The Tech Stack Analyse
 Het doel van deze opdracht is om te leren wat de verschillen en overeenkomsten zijn tussen tech-stacks.
 ( Kies een andere tech-stack voor het ontwerpen en bouwen van een website voor een opdrachtgever. )
+
+## Navigeer door het analyseer fase
+- [Wat is 11ty?](https://github.com/EmonaSantiago/15.TheTechStack/wiki/Analyse-Fase#de-uitgekozen-tech-stack)
+- [Sprint planning]()
+
 ### De uitgekozen Tech stack
 11ty
 
