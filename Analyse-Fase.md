@@ -4,7 +4,7 @@ Het doel van deze opdracht is om te leren wat de verschillen en overeenkomsten z
 
 ## Navigeer door het analyseer fase
 - [Wat is 11ty?](https://github.com/EmonaSantiago/15.TheTechStack/wiki/Analyse-Fase#de-uitgekozen-tech-stack)
-- [Sprint planning]()
+- [Sprint planning](https://github.com/EmonaSantiago/15.TheTechStack/wiki/Analyse-Fase#sprint-planning)
 
 ### De uitgekozen Tech stack
 11ty
