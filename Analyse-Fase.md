@@ -31,3 +31,12 @@ https://www.mikestreety.co.uk/blog/add-netlify-cms-to-an-existing-11ty-site/
 https://11ty.rocks/
 
 https://github.com/karateschooljohnsmit/karateschooljohnsmit.nl
+
+## Sprint Planning
+1. Start Projectboard (issues tasks)
+2. Documentatie up-to-date houden in Notion
+3. MoSCoW
+4. Redesign oba site
+5. Start 11ty project
+6. Mobilefirst
+...
