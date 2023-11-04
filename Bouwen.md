@@ -1,6 +1,6 @@
 ## Navigeer in het Bouw Fase
 - [Eleventy starten](https://github.com/EmonaSantiago/15.TheTechStack/wiki/Bouwen#eleventy-starten)
-- [Aantekeningen]()
+- [Aantekeningen](https://github.com/EmonaSantiago/15.TheTechStack/wiki/Bouwen#mijn-aantekeningen-van-het-bouwen)
 
 
 ### Eleventy starten
