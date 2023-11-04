@@ -4,29 +4,29 @@
 
 
 ### Eleventy starten
-- Project starten met de volgende commands
+**- Project starten met de volgende commands**
 1. mkdir eleventy-sample 
 2. cd eleventy-sample
-- Eleventy installeren 
+**- Eleventy installeren **
 3. npm init -y
 4. npm install @11ty/eleventy --save-dev
-- Run eleventy
+**- Run eleventy**
 5. npx @11ty/eleventy
 - Een start maken met wat richtingen
 6. echo '<!doctype html><title>Page title</title><p>Hi</p>' > index.html
 7. echo '# Page header' > README.md
-- Volgende stap is het alweer laten runnen van eleventy
+**- Volgende stap is het alweer laten runnen van eleventy**
 8. npx @11ty/eleventy
-- Bekijken van je eleventy werk 
+**- Bekijken van je eleventy werk **
 9. npx @11ty/eleventy --serve
-_Uitkomst_
+**_Uitkomst_**
 npx @11ty/eleventy --serve
 [11ty] Writing _site/index.html from ./index.html (liquid)
 [11ty] Writing _site/README/index.html from ./README.md (liquid)
 [11ty] Wrote 2 files in 0.04 seconds (v2.0.0)
 [11ty] Watching…
 [11ty] Server at http://localhost:8080/
-_^ Localhoast link_
+**_^ Localhoast link_**
 ### Mijn aantekeningen van het bouwen 
 <img width="468" alt="Schermafbeelding 2023-11-04 om 20 53 16" src="https://github.com/EmonaSantiago/15.TheTechStack/assets/90447045/9e3acdcd-e189-402f-a7dd-e92fccea0a3e">
 <img width="382" alt="Schermafbeelding 2023-11-04 om 20 53 04" src="https://github.com/EmonaSantiago/15.TheTechStack/assets/90447045/5d98977b-b059-4c32-9cb4-7a901485d4d7">
