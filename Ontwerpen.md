@@ -1,10 +1,8 @@
 ### Navigeer door het ontwerpfase!
 - [Eerste Ontwerpen](https://github.com/EmonaSantiago/15.TheTechStack/wiki/Ontwerpen#eerste-ontwerpen)
 - [De gebouwde resultaten](https://github.com/EmonaSantiago/15.TheTechStack/wiki/Ontwerpen#de-gebouwde-resultaten)
-
 - [New Teck-stack notes](https://github.com/EmonaSantiago/15.TheTechStack/wiki/Ontwerpen#new-teck-stack-notes)
-- [Mijn Redesign]()
-- [De vernieuwde resultaten]()
+
 
 ## Eerste Ontwerpen
 
