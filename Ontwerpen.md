@@ -19,6 +19,7 @@ De eerste ontwerpen resultaten zien er zo uit: https://lose-your-head-the-client
 <img width="661" alt="Schermafbeelding 2023-10-25 om 16 06 56" src="https://github.com/EmonaSantiago/15.TheTechStack/assets/90447045/d80d85f6-c9d1-451f-a441-5ac2abb2a2e4">
 
 ## New Teck-stack notes
-
-
+<img width="468" alt="Schermafbeelding 2023-11-04 om 20 53 16" src="https://github.com/EmonaSantiago/15.TheTechStack/assets/90447045/9e3acdcd-e189-402f-a7dd-e92fccea0a3e">
+<img width="382" alt="Schermafbeelding 2023-11-04 om 20 53 04" src="https://github.com/EmonaSantiago/15.TheTechStack/assets/90447045/5d98977b-b059-4c32-9cb4-7a901485d4d7">
+<img width="272" alt="Schermafbeelding 2023-11-04 om 20 55 21" src="https://github.com/EmonaSantiago/15.TheTechStack/assets/90447045/614927d1-cfef-4a24-ab66-978f533defec">
 
